@@ -1,0 +1,11 @@
+id,method_name,active_users_m,transaction_type,category
+1,MoMo,30.0,small-value,e-wallet
+2,ZaloPay,6.0,small-value,e-wallet
+3,Bank Transfer,,large-value,bank
+4,Cash Top-Up Cards,,offline,card
+5,Credit/Debit Card,,large-value,card
+6,MoMo,30.0,small-value,e-wallet
+7,ZaloPay,6.0,small-value,e-wallet
+8,Bank Transfer,,large-value,bank
+9,Cash Top-Up Cards,,offline,card
+10,Credit/Debit Card,,large-value,card

@@ -1,0 +1,13 @@
+id,genre_name,market_share_pct,player_segment,monetization
+1,MMORPG / SLG,28.0,hardcore,iap
+2,Hyper-Casual,22.0,casual,ads
+3,Action / Battle Royale,20.0,mixed,both
+4,Sports,14.0,mixed,both
+5,Strategy,10.0,hardcore,iap
+6,Other,6.0,casual,ads
+7,MMORPG / SLG,28.0,hardcore,iap
+8,Hyper-Casual,22.0,casual,ads
+9,Action / Battle Royale,20.0,mixed,both
+10,Sports,14.0,mixed,both
+11,Strategy,10.0,hardcore,iap
+12,Other,6.0,casual,ads
